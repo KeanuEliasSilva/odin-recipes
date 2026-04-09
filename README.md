@@ -1,13 +1,10 @@
-this is my first project from the odin project curriculum. it's a simple, multi-page website showcasing delicious recipes from various cultures around the world.
+# Odin Recipes
 
-features & tools used:
+This is my first project from The Odin Project curriculum. It's a simple, multi-page website showcasing delicious recipes from various cultures around the world.
 
-html structure: used headings, paragraphs, and lists to organize content.
+## Features & Tools Used
 
-navigation: implemented both absolute and relative links to connect recipe pages.
-
-multimedia: embedded images for a visual cooking experience.
-
-text formatting: used semantic tags for bold and italic styling + lists for the recipes
-
-
+* **HTML Structure:** Used headings, paragraphs, and lists to organize content.
+* **Navigation:** Implemented both absolute and relative links to connect recipe pages.
+* **Multimedia:** Embedded images for a visual cooking experience.
+* **Text Formatting:** Used semantic tags for bold and italic styling, plus lists for the recipes.
