@@ -1,0 +1,89 @@
+body {
+    box-sizing: border-box;
+    font-size: 16px;
+    padding: 0 8px;
+}
+
+img {
+    display: block;
+    margin: 0 auto 50px auto;
+}
+
+.index img {
+    margin: 0;
+}
+
+.index { 
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.rendang {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.mole-poblano {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.doro-wat {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 18px;
+}
+
+.links {
+    padding: 50px 0;
+}
+
+
+.heading {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 10px;
+    border: 4px solid black;
+    text-align: center;
+}
+
+
+.index .heading {
+    background-color: #8FAD88;
+}
+
+.rendang .heading {
+    background-color: #C04000;
+    color: white;
+}
+
+.mole-poblano .heading {
+    background-color: #8B4513;
+    color: white;
+}
+
+.doro-wat .heading {
+    background-color: #B22222;
+    color: white;
+}
+
+.comingsoon .heading {
+    background-color: #f5d7b4;
+}
+
+.marker {
+    background-color: lightgoldenrodyellow;
+}
+
+li {
+    margin: 10px 0;
+}
+
+.center {
+    text-align: center;
+}
+
+.bold {
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.rude {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: darkred;
+}
+
